@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+User-agent: Google-adstxt
+Allow: /
+
+Sitemap: https://suarez1100.github.io/bottle-matching-game/sitemap.xml
